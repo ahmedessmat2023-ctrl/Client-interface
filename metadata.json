@@ -1,0 +1,6 @@
+{
+  "name": "TryGC · Client Experience Portal",
+  "description": "Creator discovery, campaign planning, visit verification, and bilingual live reporting for brands on TryGC by Grand Community.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
